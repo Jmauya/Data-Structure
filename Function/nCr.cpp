@@ -1,7 +1,7 @@
 // Problem: Given two integers n and r, calculate nCr (the number of combinations) using the formula:
 // nCr = n! / (r! * (n - r)!)
 // Implement a recursive function fac(int n) to compute the factorial of n,
-// then use it in the nCr function to compute the result.
+// Then use it in the nCr function to compute the result.
 
 #include <iostream>
 using namespace std;
