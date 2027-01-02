@@ -16,9 +16,9 @@
 //          --scalable
 //          -- stores in heap
 
-//  ------------------------------------------------------------------
+//  
 //  Stack vs Heap
-//  --------------------------------------------------------------------
+//  
 //  Stack:
 //      - Faster access
 //      - Limited size (usually a few MBs)
@@ -29,7 +29,7 @@
 //      - Much larger size (limited by system memory)
 //      - Used for dynamic memory allocation (e.g., using new or malloc)
 //      - Requires manual management (need to free memory to avoid leaks)
-//  -----------------------------------------------------------------------
+//  
 
 
 #include <iostream>
